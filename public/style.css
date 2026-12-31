@@ -210,13 +210,16 @@ textarea:focus { box-shadow: inset 0 0 0 2px var(--primary); }
 .stage {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
-  min-height: 260px;
-  max-height: 55vh;
+  aspect-ratio: 9 / 16;
+  max-height: 62vh;
+  margin: 0 auto;
   background: #000;
   border-radius: 12px;
   overflow: hidden;
 }
+.stage.r-9-16 { aspect-ratio: 9 / 16; max-width: 340px; }
+.stage.r-16-9 { aspect-ratio: 16 / 9; max-width: 100%; }
+.stage.r-1-1 { aspect-ratio: 1 / 1; max-width: 420px; }
 .stage iframe {
   width: 100%;
   height: 100%;

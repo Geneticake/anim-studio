@@ -87,7 +87,7 @@
     <!-- Preview & Render -->
     <div class="card">
       <div class="card-title"><i class="fa-solid fa-eye"></i> Preview 3D &amp; Render</div>
-      <div class="stage">
+      <div class="stage r-9-16" id="stageBox">
         <iframe id="preview" sandbox="allow-scripts allow-same-origin allow-downloads"></iframe>
       </div>
       <div class="actions">
@@ -151,6 +151,15 @@
     <!-- Pengaturan Render -->
     <div class="card">
       <div class="card-title"><i class="fa-solid fa-gear"></i> Pengaturan Render</div>
+
+      <div class="group">
+        <div class="label">Rasio Aspek</div>
+        <div class="chips" data-group="ratio">
+          <button class="chip active" data-value="9:16">9:16 TikTok</button>
+          <button class="chip" data-value="16:9">16:9</button>
+          <button class="chip" data-value="1:1">1:1</button>
+        </div>
+      </div>
 
       <div class="group">
         <div class="label">Format Output</div>
@@ -642,6 +651,8 @@ document.querySelectorAll('.chips').forEach(group => {
         state.dur = val === 'custom' ? Number($('durInput').value || 20) : Number(val);
       } else if (key === 'fps') {
         state.fps = Number(val);
+      } else if (key === 'ratio') {
+        $('stageBox').className = 'stage r-' + val.replace(':', '-');
       } else {
         state[key] = val;
       }
