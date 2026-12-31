@@ -1,0 +1,10 @@
+{
+  "name": "anim-studio-termux",
+  "version": "1.0.0",
+  "description": "Web-based 3D Animation Studio with Termux Node.js + FFmpeg rendering",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
